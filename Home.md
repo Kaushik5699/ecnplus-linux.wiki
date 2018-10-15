@@ -1,12 +1,8 @@
 # ECN+ TCP Linux Page.
 ***
-**Project Statement**
-
-Explicit Congestion Notification (ECN) is a signaling mechanism used to inform the TCP
-sender about _congestion_. It was proposed in _RFC 3168_ and has been implemented in the
-mainline of _Linux kernel_. ECN+ is a minor extension of ECN wherein SYN/ACK packets also
-carry the ECN marks. This project intends to implement ECN+ in Linux kernel.
-
 **Introduction**
+
+**_ECN+_** is an improvement over the traditional existing **_ECN (Explicit Congestion Notification)_**, which is a congestion control mechanism that is used to notify the sender about a network congestion or overflow. This original version of ECN was proposed in **_RFC 3168_** and it has been implemented in the mainline of **_Linux kernel_**.
+
 
 
