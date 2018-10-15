@@ -6,8 +6,8 @@
 
 **Working of the original ECN**
 
-In the **_TCP/IP_** stack, congestion is usually detected by loss of packets during transmission. But with ECN the congestion is detected with the help of header bits that are sent along with the data and are echoed back by the receiver in the acknowledgment packets. The receiver echoes back the acknowledgement packets with certain bits of the header set to indicate that a congestion has been encountered.
-ECN is an optional feature that may be used between two ECN-enabled endpoints when the underlying network infrastructure also supports it.
+In the **_TCP/IP_** stack, congestion is usually detected by loss of packets during transmission. But with ECN the congestion is detected with the help of header bits that are sent along with the data and are echoed back by the receiver in the acknowledgment packets. The receiver echoes back the acknowledgement packets with certain bits of the header set to indicate that a congestion has been encountered.<br>
+ECN is an optional feature that may be used between two ECN-enabled endpoints when the underlying network infrastructure also supports it.<br>
 ECN Negotiation happens when establishing a connection. After ECN is negotiated, a router which is ECN aware may set certain bits in the IP header to indicate impending congestion. The receiver of this packet echoes this information back to the sender who can reduce its transmission rate.
 
 **TCP/IP Header**
