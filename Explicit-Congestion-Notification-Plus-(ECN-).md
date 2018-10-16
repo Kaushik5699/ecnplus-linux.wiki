@@ -12,5 +12,7 @@ ECN Negotiation happens when establishing a connection. After ECN is negotiated,
 
 **TCP/IP Header**
 
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi4z_ay6YreAhXyoIsKHZxSBiMQjRx6BAgBEAU&url=https%3A%2F%2Fstackoverflow.com%2Fquestions%2F24480272%2Fwhere-is-the-source-and-destination-address-fields-in-tcp-header&psig=AOvVaw0S-4d_uSffJLfa2yEpIoZc&ust=1539774561248728)
+
 
 
