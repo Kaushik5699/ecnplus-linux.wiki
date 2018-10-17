@@ -20,4 +20,4 @@ ECN Negotiation happens when establishing a connection. After ECN is negotiated,
 * The receiver will set the ECN-echo flag in all packets, when it receives a packet with the CE bit set. This will continue until it receives a packet with the CWR bit set, indicating that the sender has reacted to the congestion. The ECT flag is set only in packets that contain a data payload. TCP ACK packets that contain no data payload should be sent with the ECT bit clear.<br>
 [Source](https://en.wikipedia.org/wiki/Explicit_Congestion_Notification) 
 ![](https://github.com/Kaushik5699/ecnplus-linux/blob/ecnplus-linux/tcp_header.jpg)
-<p align="center">Above is the representation of the TCP Header along with the flags.[Source](https://stackoverflow.com/questions/24480272/where-is-the-source-and-destination-address-fields-in-tcp-header)</p>
+<p align="center">Above is the representation of the TCP Header along with the flags.</p>[Source](https://stackoverflow.com/questions/24480272/where-is-the-source-and-destination-address-fields-in-tcp-header)
