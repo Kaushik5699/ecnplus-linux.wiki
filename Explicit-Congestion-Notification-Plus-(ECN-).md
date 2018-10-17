@@ -12,5 +12,7 @@ ECN Negotiation happens when establishing a connection. After ECN is negotiated,
 
 **TCP/IP Header**
 
+* The initial TCP SYN packet handshake includes the addition of *_ECN-echo capability_* and *_Congestion Window Reduced (CWR)_* flags to allow the sender or the receiver to negotiate between each other regarding any congestion.
+* These two flags represent the occurrence of congestion in network and warn the peers by setting to these flags in the IP header to certain value.
 ![](https://github.com/Kaushik5699/ecnplus-linux/blob/ecnplus-linux/tcp_header.jpg)
 
