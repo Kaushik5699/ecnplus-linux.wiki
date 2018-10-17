@@ -17,13 +17,12 @@ ECN Negotiation happens when establishing a connection. After ECN is negotiated,
 **TCP/IP Header**
 
 ***
-
-* The initial TCP SYN packet handshake includes the addition of *_ECN-echo capability_* and *_Congestion Window Reduced (CWR)_* flags to allow the sender or the receiver to negotiate between each other regarding any congestion.
-* These two flags represent the occurrence of congestion in network and warn the peers by setting to these flags in the IP header to certain value.
-* The sender sets the ECN Capable Transport (ECT) bit in all packets sent.
-* If the sender receives a TCP packet with the ECN-echo flag set in the TCP header, the sender will adjust its congestion window, as if it had undergone fast recovery from a single lost packet.
-* The next sent packet will set the TCP CWR flag, to indicate to the receiver that it has reacted to the congestion. The additional caveat is that the sender will react in this way at most once every RTT interval. Further, TCP packets with the ECN-echo flag set will have no further effect on the sender within the same RTT interval. 
-* The receiver will set the ECN-echo flag in all packets, when it receives a packet with the CE bit set. This will continue until it receives a packet with the CWR bit set, indicating that the sender has reacted to the congestion. The ECT flag is set only in packets that contain a data payload. TCP ACK packets that contain no data payload should be sent with the ECT bit clear.<br>
+* The initial TCP SYN packet handshake includes the addition of *_ECN-echo capability_* and *_Congestion Window Reduced (CWR)_* flags to allow the sender or the receiver to negotiate between each other regarding any congestion.<br>
+* These two flags represent the occurrence of congestion in network and warn the peers by setting to these flags in the IP header to certain value.<br>
+* The sender sets the ECN Capable Transport (ECT) bit in all packets sent.<br>
+* If the sender receives a TCP packet with the ECN-echo flag set in the TCP header, the sender will adjust its congestion window, as if it had undergone fast recovery from a single lost packet.<br>
+* The next sent packet will set the TCP CWR flag, to indicate to the receiver that it has reacted to the congestion. The additional caveat is that the sender will react in this way at most once every RTT interval. Further, TCP packets with the ECN-echo flag set will have no further effect on the sender within the same RTT interval.<br> 
+* The receiver will set the ECN-echo flag in all packets, when it receives a packet with the CE bit set. This will continue until it receives a packet with the CWR bit set, indicating that the sender has reacted to the congestion. The ECT flag is set only in packets that contain a data payload. TCP ACK packets that contain no data payload should be sent with the ECT bit clear.
 [Source](https://en.wikipedia.org/wiki/Explicit_Congestion_Notification) 
 ![](https://github.com/Kaushik5699/ecnplus-linux/blob/ecnplus-linux/tcp_header.jpg)
 [Source](https://stackoverflow.com/questions/24480272/where-is-the-source-and-destination-address-fields-in-tcp-header)<p align="center">Above is the representation of the TCP Header along with the flags.</p>
@@ -34,7 +33,7 @@ _Example_:
 * When Host B receives this segment, it sends ACKs with the ECE flag set. 
 * When Host A receives the first ACK with the ECE flag set, it lowers its transmission rate and sends its next segment (Segment 6) with the CWR flag set. 
 * Upon receipt of Segment 6 with the CWR flag set, Host B sends subsequent ACKs with the ECE flag cleared.
-
+<p>
 **Developments on ECN**
 
 ***
