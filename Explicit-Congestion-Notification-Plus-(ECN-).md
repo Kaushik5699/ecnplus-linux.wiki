@@ -21,3 +21,13 @@ ECN Negotiation happens when establishing a connection. After ECN is negotiated,
 [Source](https://en.wikipedia.org/wiki/Explicit_Congestion_Notification) 
 ![](https://github.com/Kaushik5699/ecnplus-linux/blob/ecnplus-linux/tcp_header.jpg)
 [Source](https://stackoverflow.com/questions/24480272/where-is-the-source-and-destination-address-fields-in-tcp-header)<p align="center">Above is the representation of the TCP Header along with the flags.</p>
+_Example_:
+* Host A is sending TCP data to host B. 
+* Host A sends Segments 1 through 5. 
+* Segment 2 is forwarded by an ECN-capable router that is experiencing congestion, which sets the ECN field in the IP    header to 11. 
+* When Host B receives this segment, it sends ACKs with the ECE flag set. 
+* When Host A receives the first ACK with the ECE flag set, it lowers its transmission rate and sends its next segment (Segment 6) with the CWR flag set. 
+* Upon receipt of Segment 6 with the CWR flag set, Host B sends subsequent ACKs with the ECE flag cleared.
+
+**Developments on ECN**
+
