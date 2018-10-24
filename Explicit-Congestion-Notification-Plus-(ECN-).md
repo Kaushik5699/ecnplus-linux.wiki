@@ -26,9 +26,14 @@ ECN Negotiation happens when establishing a connection. After ECN is negotiated,
 [Source](https://en.wikipedia.org/wiki/Explicit_Congestion_Notification) 
 ![](https://github.com/Kaushik5699/ecnplus-linux/blob/ecnplus-linux/tcp_header.jpg)
 [Source](https://stackoverflow.com/questions/24480272/where-is-the-source-and-destination-address-fields-in-tcp-header)<p align="center">Above is the representation of the TCP Header along with the flags.</p>
+<p align="center">
 <!--[alt text](http://1.bp.blogspot.com/-tfuhIb-blCE/T5QidPZHTgI/AAAAAAAAEoQ/s5Prfka2gZ4/s1600/a.jpg "IP header")-->
-<img src = "http://1.bp.blogspot.com/-tfuhIb-blCE/T5QidPZHTgI/AAAAAAAAEoQ/s5Prfka2gZ4/s1600/a.jpg" alt="IP Header">
-<p align="center">IP Header</p><br>
+<img src = "http://1.bp.blogspot.com/-tfuhIb-blCE/T5QidPZHTgI/AAAAAAAAEoQ/s5Prfka2gZ4/s1600/a.jpg" alt="IP Header"><br><br>
+IP Header
+</p>
+
+***
+
 Example:
 <br>
 * Host A is sending TCP data to host B. <br>
@@ -58,4 +63,4 @@ static void tcp_ecn_send_synack(struct sock *sk, struct sk_buff *skb)
 		INET_ECN_xmit(sk);
 }
 ```
-The above is the existing code for the output tcp SYN packet in the file linux/net/ipv4/tcp_output.c. Though this code can be used as it is for ECN there is no functionality added in it. In this project we take these code snippets and functionality such that ECN header bits are also used by SYN and ACK packets.
+The above is the existing code for the output tcp SYN packet in the file **_linux/net/ipv4/tcp_output.c_**. Though this code can be used as it is for ECN there is no functionality added in it. In this project we take these code snippets and functionality such that ECN header bits are also used by SYN and ACK packets.
