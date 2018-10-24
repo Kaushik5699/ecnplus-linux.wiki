@@ -51,6 +51,7 @@ _ECN+_
 ECN+ is a development over the conventional ECN the header bits that are used for notification of congestion in data packets are also used by SYN/ACK packets for the same.
 <br>
 ```
+/* Packet ECN state for a SYN.  */
 static void tcp_ecn_send_synack(struct sock *sk, struct sk_buff *skb)
 {
 	const struct tcp_sock *tp = tcp_sk(sk);
