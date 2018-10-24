@@ -29,7 +29,7 @@ ECN Negotiation happens when establishing a connection. After ECN is negotiated,
 <!--[alt text](http://1.bp.blogspot.com/-tfuhIb-blCE/T5QidPZHTgI/AAAAAAAAEoQ/s5Prfka2gZ4/s1600/a.jpg "IP header")-->
 <img src = "http://1.bp.blogspot.com/-tfuhIb-blCE/T5QidPZHTgI/AAAAAAAAEoQ/s5Prfka2gZ4/s1600/a.jpg" alt="IP Header">
 <p align="center">IP Header</p><br>
-Example
+**Example:**
 <br>
 * Host A is sending TCP data to host B. <br>
 * Host A sends Segments 1 through 5. <br>
