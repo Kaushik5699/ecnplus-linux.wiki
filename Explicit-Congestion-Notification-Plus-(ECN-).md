@@ -27,6 +27,7 @@ ECN Negotiation happens when establishing a connection. After ECN is negotiated,
 ![](https://github.com/Kaushik5699/ecnplus-linux/blob/ecnplus-linux/tcp_header.jpg)
 [Source](https://stackoverflow.com/questions/24480272/where-is-the-source-and-destination-address-fields-in-tcp-header)<p align="center">Above is the representation of the TCP Header along with the flags.</p>
 <!--[alt text](http://1.bp.blogspot.com/-tfuhIb-blCE/T5QidPZHTgI/AAAAAAAAEoQ/s5Prfka2gZ4/s1600/a.jpg "IP header")-->
+&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
 <img src = "http://1.bp.blogspot.com/-tfuhIb-blCE/T5QidPZHTgI/AAAAAAAAEoQ/s5Prfka2gZ4/s1600/a.jpg" alt="IP Header">
 <p align="center">IP Header</p><br>
 Example:
