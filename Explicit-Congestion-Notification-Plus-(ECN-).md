@@ -58,3 +58,4 @@ static void tcp_ecn_send_synack(struct sock *sk, struct sk_buff *skb)
 		INET_ECN_xmit(sk);
 }
 ```
+The above is the existing code for the output tcp SYN packet in the file linux/net/ipv4/tcp_output.c. Though this code can be used as it is for ECN there is no functionality added in it. In this project we take these code snippets and functionality such that ECN header bits are also used by SYN and ACK packets.
