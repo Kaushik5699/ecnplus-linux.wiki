@@ -33,8 +33,10 @@ _Example_:
 * When Host B receives this segment, it sends ACKs with the ECE flag set. 
 * When Host A receives the first ACK with the ECE flag set, it lowers its transmission rate and sends its next segment (Segment 6) with the CWR flag set. 
 * Upon receipt of Segment 6 with the CWR flag set, Host B sends subsequent ACKs with the ECE flag cleared.
-<p>
-**Developments on ECN**
+
+**Developments on existing ECN**
 
 ***
-ECN+
+_ECN+_
+
+ECN+ is a development over the conventional ECN the header bits that are used for notification of congestion in data packets are also used by SYN/ACK packets for the same.
