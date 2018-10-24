@@ -7,6 +7,6 @@ The main files that deal with the TCP code in the kernel are listed here. Many o
 *  **tcp_ipv4.c:** IPv4 TCP specific code. This function hands the relevant packets to the congestion control framework. 
 * **tcp_timer.c:** Timer management functions.
 * **tcp_cong.c:** Implements pluggable TCP congestion control support and congestion control’s core framework with default implementation of New Reno logic.
-* **tcp_[name of algorithm].c:** These files implement all the different congestion control algorithms. For exam- ple, tcp_vegas.c implements the Vegas logic and tcp_cubic.c implements the TCP Cubic.
+* **tcp_[name of algorithm].c:** These files implement all the different congestion control algorithms. For example:- tcp_vegas.c implements the Vegas logic and tcp_cubic.c implements the TCP Cubic.
 
 ***
