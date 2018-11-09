@@ -80,3 +80,23 @@ static void tcp_ecn_send_synack(struct sock *sk, struct sk_buff *skb)
 ```
 The above is the existing code for the output TCP SYN packet in the file **_linux/net/ipv4/tcp_output.c_**. Though this code can be used as it is for ECN there is no functionality added in it. In this project we take these code snippets and add functionality such that ECN header bits are also used by SYN and ACK packets.
 The key point here is that ECN is available for all the packets in TCP. As we know the difference between a SYN/ACK packet from a data packet is the SYN/ACK bit of the TCP header.
+```
+/* SPDX-License-Identifier: GPL-2.0 */
+#ifndef _INET_ECN_H_
+#define _INET_ECN_H_
+
+#include <linux/ip.h>
+#include <linux/skbuff.h>
+
+#include <net/inet_sock.h>
+#include <net/dsfield.h>
+
+enum {
+	INET_ECN_NOT_ECT = 0,
+	INET_ECN_ECT_1 = 1,
+	INET_ECN_ECT_0 = 2,
+	INET_ECN_CE = 3,
+	INET_ECN_MASK = 3,
+};
+```
+The above code snippet is from **_\include\net\inet_ecn.h_** and this defines how the classic ecn functions as wrt. the available codes for congested and non-congested routes. This above snippet underlies all the available code in files like tcp_output.c, tcp_input.c just to name a few as these classes use the same code for defining the response and ack from sender and vice versa.
