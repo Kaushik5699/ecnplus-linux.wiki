@@ -14,6 +14,20 @@ In the **_TCP/IP_** stack, congestion is usually detected by loss of packets dur
 ECN is an optional feature that may be used between two ECN-enabled endpoints when the underlying network infrastructure also supports it. ECN allows end to end notification _without dropping packets_<br>
 ECN Negotiation happens when establishing a connection. After ECN is negotiated, a router which is ECN aware may set certain bits in the IP header to indicate impending congestion. The receiver of this packet echoes this information back to the sender who can reduce its transmission rate.
 
+A typical sequence of events when using ECN is mentioned below:
+
+* An ECT codepoint is set in packets transmitted by the sender to indicate that ECN is supported by the transport entities for these packets.
+
+* An ECN-capable router detects impending congestion and detects that an ECT codepoint is set in the packet it is about to drop. Instead of dropping the packet, the router chooses to set the CE codepoint in the IP header and forwards the packet.
+
+* The receiver receives the packet with the CE codepoint set, and sets the ECN-Echo flag in its next TCP ACK sent to the sender.
+
+* The sender receives the TCP ACK with ECN-Echo set, and reacts to the congestion as if a packet had been dropped.
+
+* The sender sets the CWR flag in the TCP header of the next packet sent to the receiver to acknowledge its receipt of and reaction to the ECN-Echo flag.
+
+[Source](https://tools.ietf.org/html/rfc3168#page-12)
+
 **TCP/IP Header**
 
 ***
